@@ -1,0 +1,12 @@
+{
+  "files": {
+    "Conjectures/Erdos/Ms14Gl2BruhatMackeyAndLittlewoodCost.lean": "389650bb41138d897117ae816ab228e3b0f52dccbff89cef38743431bc3d936e"
+  },
+  "harvested_at": "2026-12-17T14:48:19Z",
+  "module": "Conjectures.Erdos.Ms14Gl2BruhatMackeyAndLittlewoodCost",
+  "needs_shim": false,
+  "schema_version": 2,
+  "source": "OurGoldbachProofs, Non-CM Elliptic Artin Densities, a Six-Dimensional Variational Criterion and Finite Sets of Primitive Points (Manuscript 14, Dec 2026), §2 eq. (2.3) & §3.3 eq. (3.7)",
+  "task_id": "L-erdos-ms14-gl2-bruhat-mackey-and-littlewood-cost",
+  "upstream_commit": "9eb8e9b6862a9eb0ebcbfc3eee5f97513ef2cc71"
+}

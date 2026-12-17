@@ -1,0 +1,12 @@
+{
+  "files": {
+    "Conjectures/Erdos/Ms14FourShiftTentFourierAndGeneralFejerOptimum.lean": "2e96a8a8da168d9f6d7b00b3d3e408b138f337656263bf3f689f758b5f21da7e"
+  },
+  "harvested_at": "2026-12-17T14:48:19Z",
+  "module": "Conjectures.Erdos.Ms14FourShiftTentFourierAndGeneralFejerOptimum",
+  "needs_shim": false,
+  "schema_version": 2,
+  "source": "OurGoldbachProofs, Non-CM Elliptic Artin Densities, a Six-Dimensional Variational Criterion and Finite Sets of Primitive Points (Manuscript 14, Dec 2026), §5.5",
+  "task_id": "L-erdos-ms14-four-shift-tent-fourier-and-general-fejer-optimum",
+  "upstream_commit": "9eb8e9b6862a9eb0ebcbfc3eee5f97513ef2cc71"
+}

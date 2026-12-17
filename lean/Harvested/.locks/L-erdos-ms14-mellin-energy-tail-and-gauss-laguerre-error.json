@@ -1,0 +1,12 @@
+{
+  "files": {
+    "Conjectures/Erdos/Ms14MellinEnergyTailAndGaussLaguerreError.lean": "5a22b7ed3635fbca730fcc84338c2339ca0940a99d188f2226cb809240cb2162"
+  },
+  "harvested_at": "2026-12-17T14:48:19Z",
+  "module": "Conjectures.Erdos.Ms14MellinEnergyTailAndGaussLaguerreError",
+  "needs_shim": false,
+  "schema_version": 2,
+  "source": "OurGoldbachProofs, Non-CM Elliptic Artin Densities, a Six-Dimensional Variational Criterion and Finite Sets of Primitive Points (Manuscript 14, Dec 2026), §6.1–6.2 eq. (A3)",
+  "task_id": "L-erdos-ms14-mellin-energy-tail-and-gauss-laguerre-error",
+  "upstream_commit": "9eb8e9b6862a9eb0ebcbfc3eee5f97513ef2cc71"
+}

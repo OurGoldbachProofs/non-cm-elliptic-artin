@@ -1,0 +1,12 @@
+{
+  "files": {
+    "Conjectures/Erdos/Ms14HallSubgroupMobiusFormulaAndAbsSum.lean": "db604fdcac036673d5498745bf37bcf19a8153363615eec7bdc5c1d6bdbb063d"
+  },
+  "harvested_at": "2026-12-17T14:48:19Z",
+  "module": "Conjectures.Erdos.Ms14HallSubgroupMobiusFormulaAndAbsSum",
+  "needs_shim": false,
+  "schema_version": 2,
+  "source": "OurGoldbachProofs, Non-CM Elliptic Artin Densities, a Six-Dimensional Variational Criterion and Finite Sets of Primitive Points (Manuscript 14, Dec 2026), Appendix B §B.3",
+  "task_id": "L-erdos-ms14-hall-subgroup-mobius-formula-and-abs-sum",
+  "upstream_commit": "9eb8e9b6862a9eb0ebcbfc3eee5f97513ef2cc71"
+}
