@@ -1,0 +1,14 @@
+{
+  "files": {
+    "Conjectures/Erdos/Ms142genPgroupAutSubgroupsAndHallCost.lean": "96f44682e9e582fbe504d56743fc8d225d2bf523c8b29791e30816de2713533b",
+    "Conjectures/Erdos/Ms142genPgroupAutSubgroupsAndHallCost/Core.lean": "5b9bab5eabb0e9432d3f1e4de91e272f721761d2939ae7c6f13e78b1110099cc",
+    "Conjectures/Erdos/Ms14HallSubgroupMobiusFormulaAndAbsSum.lean": "db604fdcac036673d5498745bf37bcf19a8153363615eec7bdc5c1d6bdbb063d"
+  },
+  "harvested_at": "2026-12-17T19:55:26Z",
+  "module": "Conjectures.Erdos.Ms142genPgroupAutSubgroupsAndHallCost",
+  "needs_shim": false,
+  "schema_version": 2,
+  "source": "OurGoldbachProofs, Non-CM Elliptic Artin Densities, a Six-Dimensional Variational Criterion and Finite Sets of Primitive Points (Manuscript 14, Dec 2026), Appendix B §B.3 (full-quotient.tex, eq. (B.3) & L136–L163)",
+  "task_id": "L-erdos-ms14-2gen-pgroup-aut-subgroups-and-hall-cost",
+  "upstream_commit": "5073afbdcbc690e21f4e0cd0e6479e0d98fb5a1f"
+}
